@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Only for Bby 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Dancing Script',cursive;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+text-align:center;
+overflow-x:hidden;
+}
+
+/* floating roses */
+.rose{
+position:fixed;
+top:-50px;
+font-size:24px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh);}
+}
+
+/* lock */
+#lock{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff4d6d,#ff758c);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+z-index:10;
+}
+
+input{
+padding:15px;
+border:none;
+border-radius:20px;
+font-size:18px;
+margin:10px;
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:white;
+color:#ff2e63;
+font-size:18px;
+margin:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.container{
+display:none;
+padding:20px;
+animation:fade 1s ease;
+}
+
+.box{
+background:#fff0f6;
+padding:25px;
+border-radius:25px;
+max-width:520px;
+margin:auto;
+box-shadow:0 0 40px rgba(255,0,100,0.3);
+}
+
+img{
+width:90%;
+border-radius:20px;
+margin-top:15px;
+}
+
+#teddy,#letter,#final{
+display:none;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1,h2{color:#ff2e63}
+p{font-size:20px;color:#333;line-height:1.6}
+</style>
+</head>
+
+<body>
+
+<!-- roses -->
+<script>
+for(let i=0;i<25;i++){
+let r=document.createElement("div");
+r.className="rose";
+r.innerHTML="🌹";
+r.style.left=Math.random()*100+"vw";
+r.style.animationDuration=(5+Math.random()*5)+"s";
+document.body.appendChild(r);
+}
+</script>
+
+<!-- LOCK -->
+<div id="lock">
+<h1>Enter our special date 💗</h1>
+<input type="password" id="pass" placeholder="hint: our date">
+<br>
+<button onclick="check()">Unlock 💌</button>
+</div>
+
+<!-- SITE -->
+<div class="container" id="site">
+<div class="box">
+
+<h1>For My Bby Parthiv 💗</h1>
+<h3>From Sanju</h3>
+
+<img src="photo1.jpg">
+
+<h2>Choose honestly 😚</h2>
+<button onclick="love()">Love me 💗</button>
+<button onclick="notlove()">Love me not 😒</button>
+
+<div id="teddy">
+<h2>I knew it 😭💗</h2>
+<img src="https://media.tenor.com/8QJjv3cZ9ZMAAAAC/teddy-bear-love.gif">
+</div>
+
+<div id="letter">
+<p>
+Tum na bohot ache ho thode pagal ho meko pareshaan kr dete ho pr...  
+I lov uhhh a lot 💗  
+
+Me to chahti hu ham hamesha saath rahe ekdm khush or bby tum meko btaya karo tumhe agr meri koi btt buri lge ya me jyda pareshaan kru tumhe ya koi or kare…  
+ab tumse pyaar karti hu agr tumhe problem hogi to meko bht bura lgega…  
+
+Ye valentine waali chije to meko boht cringe lgti thi pr tumhare liye karne ka man ho gya…  
+mujhe saari cringe, aesthetic, romantic, filmy chije sab karni h…  
+
+Jabse tum meri life me aaye ho me khush ho boht…  
+pure din me bas yai sochti hu ye parthiv ko btaungi…  
+mujhe hamesha tumse baat karne ka man rehta hai…  
+
+Tum puchte ho na tumhari konsi btt achi lgi…  
+yahi ki tum ekdm real ho…  
+lagta hai tum kbhi mera trust ni todoge…  
+
+Tum mere liye special ho… important ho…  
+isliye mene apne male friends se bhi baat band krdi…  
+bas tum khush raha karo…  
+
+Me gussa ho jti hu pr tum hi pehle ladke ho jise mene itni importance di…  
+tumhare alawa koi trust krne layak lga hi nhi…  
+
+Abhi to me reh hi ni sakti tumhare bina…  
+bhagwaan ji sab thik kr dete hai…  
+
+Again lov uhh so much bby…  
+Please hamesha ese hi rehna tum…  
+Love uhhh forever 😘💗
+</p>
+</div>
+
+<div id="final">
+<h1>Will you stay mine forever? 💍</h1>
+<button onclick="alert('Already mine 😌💗')">YES</button>
+</div>
+
+<br>
+
+<audio id="song" loop preload="auto">
+<source src="saanware.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+</div>
+
+<script>
+function check(){
+let p=document.getElementById("pass").value;
+
+if(p==="10 nov 25"){
+document.getElementById("lock").style.display="none";
+document.getElementById("site").style.display="block";
+
+let music=document.getElementById("song");
+setTimeout(()=>{
+music.play().catch(()=>{
+document.body.addEventListener("click",()=>{music.play();},{once:true});
+});
+},300);
+
+}else{
+alert("Wrong password 😏");
+}
+}
+
+function love(){
+document.getElementById("teddy").style.display="block";
+document.getElementById("letter").style.display="block";
+
+setTimeout(()=>{
+document.getElementById("final").style.display="block";
+},2500);
+}
+
+function notlove(){
+alert("Only love me allowed 😤💗");
+}
+</script>
+
+</body>
+</html>
